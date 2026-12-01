@@ -85,3 +85,6 @@
 .contact-card .contact-person h3{margin:0;min-width:0}
 .contact-portrait{display:block;width:84px;height:100px;flex-shrink:0;object-fit:cover;object-position:center 25%;border-radius:6px;background:var(--cream)}
 @media(max-width:420px){.contact-person{gap:16px}.contact-portrait{width:72px;height:86px}.contact-card .contact-person h3{font-size:22px}}
+
+/* Main-page demonstration notice. */
+.demo-notice{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:6px 14px;background:var(--navy);color:#fff;padding:12px 5%;text-align:center;font-size:14px;line-height:1.5;border-bottom:3px solid var(--orange)}.demo-notice strong{color:#ffb58d;font-size:12px;letter-spacing:.08em;text-transform:uppercase}
