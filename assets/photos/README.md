@@ -16,6 +16,7 @@ The microscopy image uses lossless compression. No generative editing was applie
 | histology-slides.webp | vdl_171127-044.jpg |
 | specimen-tubes.webp | UI-03-150416-449.jpg |
 | ying-fang-laboratory.webp | fang-ying-230524-fz-002e2.JPG |
+| preclinical-research-team.webp | WhatsApp Image 2026-12-04 at 16.37.42.jpeg |
 | automated-tissue-staining.webp | vdl_171127-030.jpg |
 
 The PRRSV fluorescence image was supplied as a figure from Fang et al., PNAS, 2012. Its source is credited in the research panel.
